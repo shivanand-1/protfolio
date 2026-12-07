@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shivanand Devakate | Freelance AI/ML Engineer &amp; Python Developer</title>
+<meta name="description" content="Freelance AI/ML engineer and Python developer. Hire Shivanand Devakate for AI/ML, LLM, RAG, Django and FastAPI projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
+<style>
+:root{--void:#05060f;--mid:#0b1030;--violet:#8a6bff;--cyan:#4fd8ff;--txt:#e7eaff;--mute:#a3a9d4;--glass:rgba(20,24,60,.55);--line:rgba(140,150,255,.22);--serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:radial-gradient(ellipse at 20% 0,#1a1050 0,transparent 50%),radial-gradient(ellipse at 90% 40%,#0d2a55 0,transparent 45%),var(--void);color:var(--txt);font:16px/1.65 var(--sans);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:1}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+section{padding:96px 0}
+.sh{margin-bottom:40px}.sh h2{font-size:clamp(1.9rem,4vw,2.6rem)}.sh p{color:var(--mute);margin:8px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--txt);font:inherit;font-weight:600;cursor:pointer;transition:.25s}
+.btn:hover{border-color:var(--cyan);box-shadow:0 0 22px rgba(79,216,255,.3)}
+.btn.p{background:linear-gradient(135deg,var(--violet),#4a7dff);border-color:transparent}
+.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:24px}
+/* intro */
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at center,#1b1260,var(--void) 70%);transition:opacity .9s,transform .9s}
+#intro.go{opacity:0;transform:scale(3);pointer-events:none}
+#intro h1{font-size:clamp(2.4rem,8vw,5rem);text-shadow:0 0 40px rgba(138,107,255,.7)}
+#intro p{color:var(--mute);font-size:1.15rem;margin:14px 0 34px}
+#intro canvas{position:absolute;inset:0;z-index:-1}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(5,6,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:var(--serif);font-size:1.3rem;font-weight:700}
+.links{display:flex;gap:22px;align-items:center}
+.links a.l{position:relative;color:var(--mute);font-size:.95rem;padding:4px 0;transition:.2s}
+.links a.l::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--cyan);box-shadow:0 0 8px var(--cyan);transition:.25s}
+.links a.l:hover,.links a.l.on{color:var(--txt)}.links a.l:hover::after,.links a.l.on::after{width:100%}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--txt);border-radius:10px;width:44px;height:40px;font-size:1.3rem;cursor:pointer}
+@media(max-width:900px){.burger{display:block}.links{position:absolute;top:66px;left:0;right:0;flex-direction:column;background:rgba(5,6,15,.96);padding:18px;gap:16px;display:none;border-bottom:1px solid var(--line)}.links.open{display:flex}}
+/* hero */
+#home{min-height:calc(100vh - 66px);display:flex;align-items:center;padding:60px 0}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hi{color:var(--cyan);letter-spacing:.14em;font-size:.9rem;margin:0 0 10px}
+.hero h1{font-size:clamp(2.4rem,6.4vw,4.6rem)}
+.role{font-family:var(--serif);font-size:1.5rem;color:var(--violet);margin:14px 0 4px}
+.type{min-height:2em;color:var(--cyan);font-size:1.1rem}.type::after{content:"|";animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero p.d{color:var(--mute);max-width:54ch}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.soc{display:flex;gap:10px}.soc a{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;transition:.25s}.soc a:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.orb{position:relative;width:min(340px,80vw);aspect-ratio:1;margin:auto}
+.orb .ring{position:absolute;inset:-6%;border:1px solid rgba(138,107,255,.5);border-radius:50%;animation:sp 24s linear infinite}
+.orb .ring.b{inset:-18%;border-color:rgba(79,216,255,.35);animation-duration:38s;animation-direction:reverse;border-style:dashed}
+.orb .ring i{position:absolute;top:-9px;left:50%;width:18px;height:18px;border-radius:50%;background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
+.orb .ph{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:3px solid var(--violet);box-shadow:0 0 60px rgba(138,107,255,.5);background:linear-gradient(145deg,#1b1260,#0b2a55);display:grid;place-items:center}
+.orb .ph img{width:100%;height:100%;object-fit:cover}
+.orb .ph span{font-family:var(--serif);font-size:4.5rem;color:var(--txt)}
+.fi{position:absolute;font-size:1.5rem;animation:fl 6s ease-in-out infinite}
+@keyframes sp{to{transform:rotate(360deg)}}@keyframes fl{50%{transform:translateY(-12px)}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:left}.orb{order:-1;margin:20px auto 40px;width:min(250px,70vw)}}
+/* about etc */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:30px}.about p{color:var(--mute);margin:0 0 16px}
+.info{display:grid;gap:14px}.info .card{padding:16px 20px}.info b{display:block;color:var(--cyan);font-size:.85rem;margin-bottom:2px}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+.tl{position:relative;padding-left:34px;display:grid;gap:26px}.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--violet),var(--cyan))}
+.tl .card{position:relative}.tl .card::before{content:"";position:absolute;left:-34px;top:28px;width:18px;height:18px;border-radius:50%;background:var(--void);border:3px solid var(--cyan);box-shadow:0 0 14px var(--cyan)}
+.tl h3{font-size:1.3rem}.tl .m{color:var(--mute);font-size:.95rem;margin:4px 0}.tl .yr{color:var(--violet);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.skills h3{font-size:1.15rem;margin-bottom:14px}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:6px 13px;border-radius:999px;border:1px solid var(--line);font-size:.9rem;color:var(--txt);background:rgba(138,107,255,.08);transition:.2s}.chip:hover{border-color:var(--cyan);background:rgba(79,216,255,.12);transform:translateY(-2px)}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.proj .card{display:flex;flex-direction:column;gap:12px;transition:.25s}.proj .card:hover{border-color:var(--cyan);box-shadow:0 0 30px rgba(79,216,255,.15)}
+.proj .ic{font-size:2rem}.proj h3{font-size:1.3rem}.proj p{color:var(--mute);margin:0;flex:1}
+.proj .row{margin:6px 0 0}.btn.s{padding:8px 16px;font-size:.9rem}
+.cert{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.cert b{display:block;font-family:var(--serif);font-size:1.1rem;margin-bottom:6px}.cert span{color:var(--cyan);font-size:.9rem}
+.gh{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:800px){.gh{grid-template-columns:1fr}}
+.gh p{color:var(--mute)}
+dialog{border:1px solid var(--line);border-radius:20px;background:#0c1033;color:var(--txt);max-width:620px;width:calc(100% - 32px);padding:30px}
+dialog::backdrop{background:rgba(2,3,10,.75);backdrop-filter:blur(4px)}
+dialog h3{font-size:1.6rem;margin-bottom:12px}dialog h4{color:var(--cyan);margin:18px 0 6px;font-size:1rem}dialog p,dialog li{color:var(--mute)}dialog ul{padding-left:20px;margin:0}
+.x{float:right;background:none;border:1px solid var(--line);color:var(--txt);border-radius:50%;width:36px;height:36px;cursor:pointer;font-size:1rem}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}@media(max-width:800px){.contact{grid-template-columns:1fr}}
+.contact ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}.contact li a{color:var(--cyan)}
+form{display:grid;gap:14px}label{font-size:.9rem;color:var(--mute);display:grid;gap:6px}
+input,textarea,select{font:inherit;color:var(--txt);background:rgba(5,6,15,.6);border:1px solid var(--line);border-radius:12px;padding:11px 14px;width:100%}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--cyan);border-color:transparent}
+.err{color:#ff8a9b;font-size:.82rem;min-height:1em}.st{font-size:.92rem;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:36px 0;text-align:center;color:var(--mute)}footer .soc{justify-content:center;margin:16px 0}
+.top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--txt);cursor:pointer;opacity:0;pointer-events:none;transition:.3s}.top.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+.av{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;color:var(--mute);margin:0 0 14px}.av i{width:9px;height:9px;border-radius:50%;background:#3ddc97;box-shadow:0 0 10px #3ddc97}.av.off i{background:#ff8a9b;box-shadow:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}option{background:#0c1033}input[type=date]{color-scheme:dark}#dq{max-width:680px}.links .btn.s{padding:7px 14px}
+.rate{display:flex;flex-direction:row-reverse;justify-content:flex-end}.rate input{position:absolute;opacity:0;width:1px;height:1px;padding:0}.rate label{display:block;font-size:2rem;line-height:1;padding:0 3px;color:var(--line);cursor:pointer}.rate input:checked~label,.rate label:hover,.rate label:hover~label{color:#ffc857}.rate input:focus-visible+label{outline:2px solid var(--cyan);border-radius:6px}.sg{color:#ffc857;letter-spacing:2px}.sg i{font-style:normal;color:var(--line)}.cert .card p{color:var(--txt)}
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<div id="intro" role="dialog" aria-label="Welcome">
+  <canvas id="wc" aria-hidden="true"></canvas>
+  <div>
+    <h1>Welcome to My Universe</h1>
+    <p>Freelance AI/ML Engineer &amp; Python Developer</p>
+    <button class="btn p" id="launch">Launch My Portfolio</button>
+  </div>
+</div>
+
+<header>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a href="#home" class="logo">Shiva</a>
+    <button class="burger" id="bg" aria-label="Toggle menu" aria-expanded="false" aria-controls="lk">☰</button>
+    <div class="links" id="lk"></div>
+  </div>
+</nav>
+</header>
+
+<main>
+<section id="home"><div class="wrap hero">
+  <div>
+    <p class="av" id="av"></p>
+    <p class="hi">HELLO, WORLD! I'M</p>
+    <h1>SHIVANAND DEVAKATE</h1>
+    <div class="role">Freelance AI/ML Engineer &amp; Python Developer</div>
+    <div class="type" id="type" aria-live="off"></div>
+    <p class="d">I build AI/ML applications, LLM and RAG solutions, and Django/FastAPI backends for clients who need practical, working software. Tell me what you need and I'll reply by email.</p>
+    <div class="row"><button class="btn p" type="button" data-hire="">Hire Me</button><a class="btn" href="#projects">View Projects</a><span data-resume></span></div>
+    <div class="soc" data-social></div>
+  </div>
+  <div class="orb">
+    <div class="ring"><i></i></div><div class="ring b"><i></i></div>
+    <div class="ph" id="ph"><span>SD</span></div>
+    <span class="fi" style="top:-4%;right:2%">🧠</span><span class="fi" style="bottom:6%;left:-8%;animation-delay:-2s">🐍</span><span class="fi" style="bottom:-6%;right:10%;animation-delay:-4s">⚡</span>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="sh rv"><h2>About Me</h2><p>The Developer Behind the Code</p></div>
+  <div class="about rv">
+    <div>
+      <p>I'm Shivanand Devakate, a Computer Science Engineering graduate from Government Engineering College, Chamarajanagar. My primary interests include Generative AI, machine learning, Python development, and building intelligent applications.</p>
+      <p>I enjoy exploring how large language models, embeddings, vector databases, and retrieval-augmented generation can solve real-world problems.</p>
+      <p>Through personal projects, I continue to strengthen my technical skills and develop practical applications. I now take on freelance projects where I can apply these skills to build useful AI-powered products for clients.</p>
+    </div>
+    <div class="info">
+      <div class="card"><b>Education</b>B.E. Computer Science and Engineering</div>
+      <div class="card"><b>Primary Language</b>Python</div>
+      <div class="card"><b>Interests</b>GenAI, LLMs, RAG, Machine Learning</div>
+      <div class="card"><b>Work</b>Freelance AI/ML and Python projects</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="sh rv"><h2>Services</h2><p>What I can build for you.</p></div>
+  <div class="proj rv" id="sv"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="sh rv"><h2>Education</h2><p>Where the journey started</p></div>
+  <div class="tl rv">
+    <div class="card"><h3>Government Engineering College, Chamarajanagar</h3><div class="m">Bachelor of Engineering, Computer Science and Engineering</div><div class="m">Visvesvaraya Technological University</div><div class="m"><span class="yr">2022–2026</span> · CGPA 8.0/10</div></div>
+    <div class="card"><h3>Chaitanya Science PU College, Vijayapura</h3><div class="m">Pre-University Education, PCMB</div><div class="m"><span class="yr">2020–2022</span> · 85%</div></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="sh rv"><h2>My Tech Arsenal</h2><p>Tools I work with, grouped by area.</p></div>
+  <div class="skills rv" id="sk"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="sh rv"><h2>Projects From My Universe</h2><p>Practical applications built while exploring AI and software engineering.</p></div>
+  <div class="proj rv" id="pj"></div>
+</div></section>
+
+<section id="certifications"><div class="wrap">
+  <div class="sh rv"><h2>Certifications &amp; Learning</h2><p>Courses and programs completed.</p></div>
+  <div class="cert rv" id="ct"></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="sh rv"><h2>Client Reviews</h2><p id="rsum"></p></div>
+  <div class="cert rv" id="ts"></div>
+  <div class="rv" style="text-align:center;margin-top:26px"><button class="btn" type="button" data-review>★ Write a review</button></div>
+</div></section>
+
+<section id="github"><div class="wrap">
+  <div class="sh rv"><h2>Building, Learning, and Sharing</h2><p>Code lives on GitHub.</p></div>
+  <div class="gh rv">
+    <div class="card"><h3>GitHub profile</h3><p>shivanand-1</p><a class="btn p" data-gh target="_blank" rel="noopener">Visit my repositories</a></div>
+    <div class="card"><h3>Ongoing learning</h3><p>Deepening my work with RAG pipelines, embeddings and vector databases, and shipping small AI apps with Python, FastAPI and Streamlit. Featured repositories will appear here once the links are added.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="sh rv"><h2>Let's Build Something Intelligent</h2><p>Have a project in mind? Send your requirements and I'll get back to you by email.</p></div>
+  <div class="contact rv">
+    <div class="card"><h3>Get in touch</h3>
+      <ul><li>Email: <a data-mail></a></li><li>LinkedIn: <a data-li target="_blank" rel="noopener">Shivanand Devakate</a></li><li>GitHub: <a data-gh target="_blank" rel="noopener">shivanand-1</a></li><li>Location: Karnataka, India</li></ul></div>
+    <div class="card"><h3>Start a project</h3><p style="color:var(--mute)">Share your requirements through the project enquiry form. It goes straight to my inbox and you receive a confirmation email.</p><button class="btn p" type="button" data-hire="">Hire Me</button></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <strong>Shivanand Devakate</strong>
+  <div>Freelance AI/ML Engineer &amp; Python Developer</div>
+  <div class="soc" data-social></div>
+  <div>© <span id="yr"></span> Shivanand Devakate</div>
+</div></footer>
+<button class="top" id="top" aria-label="Back to top">↑</button>
+
+<dialog id="dl" aria-labelledby="dt"></dialog>
+
+<dialog id="dr" aria-labelledby="drt">
+  <button class="x" type="button" aria-label="Close" onclick="dr.close()">✕</button>
+  <h3 id="drt">Write a review</h3>
+  <form id="rf" novalidate>
+    <label>Your name *<input name="name" autocomplete="name"><span class="err"></span></label>
+    <label>Email * (kept private, only used to verify your review)<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
+    <label>Company / role (optional)<input name="role"><span class="err"></span></label>
+    <div><div style="font-size:.9rem;color:var(--mute);margin-bottom:4px">Rating *</div>
+      <div class="rate"><input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars">★</label><input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars">★</label><input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars">★</label><input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars">★</label><input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star">★</label></div><span class="err"></span></div>
+    <label>Your review * (10 to 600 characters)<textarea name="review" rows="4"></textarea><span class="err"></span></label>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn p" type="submit">Submit review</button><div class="st" id="rst" role="status"></div>
+  </form>
+  <div id="rok" hidden><h4>Thank you!</h4><p></p><button class="btn p" type="button" onclick="dr.close()">Close</button></div>
+</dialog>
+
+<dialog id="dq" aria-labelledby="dqt">
+  <button class="x" type="button" aria-label="Close" onclick="dq.close()">✕</button>
+  <h3 id="dqt">Hire me for your project</h3>
+  <form id="ef" novalidate></form>
+  <div id="eqok" hidden><h4>Request sent</h4><p></p><button class="btn p" type="button" onclick="dq.close()">Close</button></div>
+</dialog>
+
+<script>
+/* ===== EDIT ME: all personal config lives here ===== */
+const CONFIG={
+  email:"shivananddevakate497@gmail.com",
+  linkedin:"https://www.linkedin.com/in/shivanand-devakate",
+  github:"https://github.com/shivanand-1",
+  resume:"",            // e.g. "resume.pdf" placed next to index.html
+  photo:"",             // e.g. "profile.jpg" placed next to index.html
+  apiUrl:"https://YOUR-BACKEND.onrender.com/api/enquiry", // Replace with your deployed FastAPI URL
+  availability:{open:true,text:"Available for freelance projects"}
+};
+const SKILLS={
+  "Programming":["Python","SQL","JavaScript","HTML","CSS"],
+  "AI and Machine Learning":["NumPy","Pandas","Matplotlib","Scikit-learn","TensorFlow","PyTorch","Machine Learning","Deep Learning","Natural Language Processing"],
+  "Generative AI":["Large Language Models","Prompt Engineering","LangChain","Retrieval-Augmented Generation (RAG)","Text Embeddings","Vector Databases","Hugging Face","Groq API"],
+  "Backend and Development":["FastAPI","Flask","Django","Streamlit","REST APIs","MySQL","SQLite"],
+  "Developer Tools":["Git","GitHub","VS Code","Jupyter Notebook"]
+};
+const PROJECTS=[
+ {icon:"🥗",name:"AI Nutrition Detection System",repo:"",demo:"",
+  desc:"An AI-powered nutrition application designed to identify food items from meal images and estimate nutritional information such as calories, protein, carbohydrates, and fats.",
+  tech:["Python","YOLOv8","FastAPI","Streamlit","Machine Learning"],
+  problem:"Tracking nutrition by hand is slow. This app reads a meal photo and estimates its nutritional content.",
+  approach:"A YOLOv8 model detects food items, a FastAPI backend serves predictions, and a Streamlit interface lets users upload images.",
+  features:["Food detection from images","Nutritional information estimation","API-based backend architecture","User-friendly interface"],planned:[]},
+ {icon:"🎬",name:"YouTube Video Summarizer",repo:"",demo:"",
+  desc:"An AI-powered application designed to transcribe YouTube videos and generate concise summaries using speech recognition and large language models.",
+  tech:["Python","Whisper","yt-dlp","FFmpeg","LangChain","Groq API","Streamlit"],
+  problem:"Long videos take time to watch. This tool turns them into short summaries.",
+  approach:"yt-dlp and FFmpeg fetch the audio, Whisper transcribes it, LangChain chunks the text, and an LLM via the Groq API writes the summary.",
+  features:["Video transcription","Text processing and chunking","AI-generated summaries","Interactive interface"],planned:[]},
+ {icon:"📚",name:"Student Study Helper",repo:"",demo:"",
+  desc:"A document-based AI study assistant designed to help students retrieve information from uploaded study materials using semantic search and retrieval-augmented generation.",
+  tech:["Python","LangChain","ChromaDB","Embeddings","RAG"],
+  problem:"Finding answers inside long study materials is tedious.",
+  approach:"Documents are split into chunks, embedded and stored in ChromaDB. Questions retrieve the most relevant chunks, which ground the generated answer.",
+  features:["Document ingestion","Text chunking","Semantic retrieval","Question answering based on document content"],planned:[]},
+ {icon:"🏠",name:"Bengaluru House Price Prediction",repo:"",demo:"",
+  desc:"A machine learning application designed to estimate Bengaluru property prices using housing data and predictive modeling.",
+  tech:["Python","Pandas","Scikit-learn","Machine Learning","Streamlit"],
+  problem:"Property prices vary widely across the city and are hard to estimate.",
+  approach:"Housing data is cleaned and prepared with Pandas, models are trained and evaluated with Scikit-learn, and predictions are served through Streamlit.",
+  features:["Data preprocessing","Model training and evaluation","Price prediction interface"],planned:[]}
+];
+const CERTS=[
+ ["Python and Python for Data Science","Infosys Springboard"],
+ ["Python Full AIML Developer","QSpiders"],
+ ["Data Science Internship Certification","YHills"],
+ ["Programming Fundamentals Certification","CodeWithHarry"]
+];
+const NAV=["Home","About","Services","Skills","Projects","Reviews","Contact"];
+const ROLES=["Freelance AI/ML Engineer","Python Developer","Generative AI and LLM Apps","RAG Chatbot Developer"];
+const SERVICES=[
+ ["🤖","AI/ML Application Development","End-to-end machine learning applications, from data preparation and model training to a usable interface or API.",["Python","Scikit-learn","TensorFlow","PyTorch","Streamlit"]],
+ ["✨","Generative AI and LLM Integration","Add LLM features such as summarisation, extraction and assistants to your product or workflow.",["LLMs","Prompt Engineering","LangChain","Groq API","Hugging Face"]],
+ ["💬","RAG-based Chatbot Development","Chatbots that answer from your own documents using embeddings and semantic retrieval.",["RAG","Embeddings","ChromaDB","LangChain","FastAPI"]],
+ ["🐍","Python Backend Development","Clean, maintainable Python backends, APIs and automation scripts.",["Python","REST APIs","SQL","MySQL","SQLite"]],
+ ["⚡","Django and FastAPI Development","Web backends and APIs built with Django or FastAPI.",["Django","FastAPI","Flask","REST APIs","Git"]],
+ ["📊","Data Analysis and Machine Learning Solutions","Data cleaning, analysis and predictive models that turn raw data into decisions.",["Pandas","NumPy","Matplotlib","Scikit-learn","SQL"]]
+];
+const REVIEWS=[]; /* add only genuine, approved reviews: [rating 1-5,"review text","Client name","Role, Company"] */
+const FIELDS=[["name","Your name",1],["company","Company (optional)"],["email","Email address",1,"email"],["phone","Phone number (optional)",0,"tel"],["title","Project title",1],["category","Project category",1,"select"],["description","Project description",1,"textarea"],["technologies","Required technologies (optional)"],["budget","Estimated budget (e.g. INR 20,000-50,000)",1],["deadline","Project deadline",1,"date"],["extra","Additional requirements (optional)",0,"textarea"]];
+/* ===== end config ===== */
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ICON={gh:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.300-1.3-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg>',
+ li:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.800v1.600h.1c.5-1 1.800-1.900 3.700-1.900 4 0 4.700 2.600 4.700 6V21h-4v-5c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V21h-4z"/></svg>',
+ ml:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'};
+
+/* nav */
+$("#lk").innerHTML=NAV.map(n=>`<a class="l" href="#${n.toLowerCase()}">${n}</a>`).join("")+'<button class="btn s p" type="button" data-hire="">Hire Me</button><span data-resume></span>';
+const bg=$("#bg"),lk=$("#lk");
+bg.onclick=()=>{const o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o);bg.textContent=o?"✕":"☰"};
+$$("#lk a").forEach(a=>a.addEventListener("click",()=>{lk.classList.remove("open");bg.setAttribute("aria-expanded","false");bg.textContent="☰"}));
+const secs=NAV.map(n=>$("#"+n.toLowerCase()));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#lk a.l").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+secs.forEach(s=>spy.observe(s));
+
+/* config-driven bits */
+$$("[data-social]").forEach(c=>c.innerHTML=`<a href="${CONFIG.github}" target="_blank" rel="noopener" aria-label="GitHub">${ICON.gh}</a><a href="${CONFIG.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${ICON.li}</a><a href="mailto:${CONFIG.email}" aria-label="Email">${ICON.ml}</a>`);
+$$("[data-gh]").forEach(a=>{a.href=CONFIG.github+(a.classList.contains("btn")?"?tab=repositories":"")});
+$$("[data-li]").forEach(a=>a.href=CONFIG.linkedin);
+$$("[data-mail]").forEach(a=>{a.href="mailto:"+CONFIG.email;a.textContent=CONFIG.email});
+$$("[data-resume]").forEach(s=>{s.outerHTML=CONFIG.resume?`<a class="btn s" href="${esc(CONFIG.resume)}" download>Download Resume</a>`:`<button class="btn s" type="button" aria-disabled="true" title="Add your PDF and set CONFIG.resume to enable this" onclick="alert('Resume not added yet. Place your PDF next to index.html and set CONFIG.resume.')">Download Resume</button>`});
+$("#yr").textContent=new Date().getFullYear();
+if(CONFIG.photo){const i=new Image();i.alt="Shivanand Devakate";i.onload=()=>{$("#ph").innerHTML="";$("#ph").append(i)};i.src=CONFIG.photo}
+
+/* skills, certs, projects */
+$("#sk").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="card"><h3>${k}</h3><div class="chips">${v.map(s=>`<span class="chip">${s}</span>`).join("")}</div></div>`).join("");
+$("#ct").innerHTML=CERTS.map(c=>`<div class="card"><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+$("#pj").innerHTML=PROJECTS.map((p,i)=>`<article class="card"><div class="ic" aria-hidden="true">${p.icon}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="chips">${p.tech.map(t=>`<span class="chip">${t}</span>`).join("")}</div><div class="row"><button class="btn s p" data-i="${i}">View Details</button><a class="btn s" target="_blank" rel="noopener" href="${p.repo||CONFIG.github+'?tab=repositories'}">GitHub</a>${p.demo?`<a class="btn s" target="_blank" rel="noopener" href="${p.demo}">Live Demo</a>`:""}</div></article>`).join("");
+const dl=$("#dl");
+$("#pj").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;const p=PROJECTS[b.dataset.i];
+ dl.innerHTML=`<button class="x" aria-label="Close" onclick="dl.close()">✕</button><h3 id="dt">${p.icon} ${p.name}</h3><h4>Problem</h4><p>${p.problem}</p><h4>Approach</h4><p>${p.approach}</p><h4>Technologies</h4><div class="chips">${p.tech.map(t=>`<span class="chip">${t}</span>`).join("")}</div><h4>Key features</h4><ul>${p.features.map(f=>`<li>${f}</li>`).join("")}</ul>${p.planned.length?`<h4>Planned</h4><ul>${p.planned.map(f=>`<li>${f}</li>`).join("")}</ul>`:""}`;
+ dl.showModal()});
+dl.addEventListener("click",e=>{if(e.target===dl)dl.close()});
+
+/* services, testimonials, availability */
+const A=CONFIG.availability;$("#av").className="av"+(A.open?"":" off");$("#av").innerHTML=`<i></i>${esc(A.open?A.text:"Currently unavailable")}`;
+$("#sv").innerHTML=SERVICES.map(v=>`<article class="card"><div class="ic" aria-hidden="true">${v[0]}</div><h3>${v[1]}</h3><p>${v[2]}</p><div class="chips">${v[3].map(t=>`<span class="chip">${t}</span>`).join("")}</div><div class="row"><button class="btn s p" type="button" data-hire="${esc(v[1])}">Hire Me</button></div></article>`).join("");
+
+/* reviews */
+const stars=n=>`<span class="sg" role="img" aria-label="${n} out of 5 stars">${"★".repeat(n)}<i>${"★".repeat(5-n)}</i></span>`;
+if(REVIEWS.length){const avg=REVIEWS.reduce((a,r)=>a+r[0],0)/REVIEWS.length;$("#rsum").innerHTML=`${stars(Math.round(avg))} ${avg.toFixed(1)} from ${REVIEWS.length} review${REVIEWS.length>1?"s":""}`;
+ $("#ts").innerHTML=REVIEWS.map(r=>`<div class="card">${stars(r[0])}<p>“${esc(r[1])}”</p><b>${esc(r[2])}</b><span>${esc(r[3]||"")}</span></div>`).join("")}
+else{$("#rsum").textContent="No reviews yet. Worked with me? I'd love your feedback.";$("#ts").hidden=true}
+const dr=$("#dr"),rf=$("#rf");
+document.addEventListener("click",e=>{if(e.target.closest("[data-review]")){rf.hidden=false;$("#rok").hidden=true;$("#rst").textContent="";dr.showModal()}});
+dr.addEventListener("click",e=>{if(e.target===dr)dr.close()});
+rf.addEventListener("submit",async e=>{e.preventDefault();const st=$("#rst");st.textContent="";let ok=true;
+ const err=(n,m)=>{const el=n==="rating"?$(".rate",rf):rf.elements[n];if(el&&el.nextElementSibling){el.nextElementSibling.textContent=m;if(m)ok=false}};
+ const v=n=>(rf.elements[n].value||"").trim(),rt=(new FormData(rf).get("rating"))||"";
+ err("name",v("name")?"":"This field is required.");
+ err("email",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("email"))?"":"Enter a valid email address.");
+ err("rating",rt?"":"Please choose a star rating.");
+ err("review",v("review").length<10?"Please write at least 10 characters.":v("review").length>600?"Maximum 600 characters.":"");
+ if(!ok)return;
+ const b=$("button[type=submit]",rf);b.disabled=true;b.textContent="Sending…";
+ try{const r=await fetch(CONFIG.apiUrl.replace("enquiry","review"),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(rf)))});
+  const j=await r.json().catch(()=>({}));
+  if(r.ok){$("#rok p").textContent=j.message||"Your review has been sent.";rf.hidden=true;$("#rok").hidden=false;rf.reset();return}
+  if(j.errors)for(const k in j.errors)err(k,j.errors[k]);
+  st.textContent=j.message||"Something went wrong. Please try again."}
+ catch{st.textContent="Could not reach the server. Please try again later."}
+ finally{b.disabled=false;b.textContent="Submit review"}});
+
+/* project enquiry */
+const dq=$("#dq"),ef=$("#ef");
+const ctl=([n,l,r,t])=>{const a=`name="${n}" ${r?"required":""}`;
+ const c=t==="select"?`<select ${a}>${[...SERVICES.map(v=>v[1]),"Other"].map(o=>`<option>${esc(o)}</option>`).join("")}</select>`:t==="textarea"?`<textarea ${a} rows="${n==="description"?5:3}"></textarea>`:`<input ${a} type="${t||"text"}" ${n==="name"?'autocomplete="name"':n==="email"?'autocomplete="email"':""}>`;
+ return`<label>${l}${r?" *":""}${c}<span class="err"></span></label>`};
+ef.innerHTML=FIELDS.map(ctl).join("")+'<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn p" type="submit">Send project request</button><div class="st" id="est" role="status"></div>';
+const SUBMIT=$("button[type=submit]",ef);
+document.addEventListener("click",e=>{const b=e.target.closest("[data-hire]");if(!b)return;
+ ef.hidden=false;$("#eqok").hidden=true;$("#est").textContent="";
+ if(b.dataset.hire)ef.elements.category.value=b.dataset.hire;
+ $$("#lk.open").forEach(()=>bg.click());dq.showModal()});
+dq.addEventListener("click",e=>{if(e.target===dq)dq.close()});
+ef.addEventListener("submit",async e=>{e.preventDefault();const st=$("#est");st.textContent="";let ok=true;
+ FIELDS.forEach(([n,l,r,t])=>{const el=ef.elements[n],er=el.nextElementSibling,v=el.value.trim();let m="";
+  if(r&&!v)m="This field is required.";else if(t==="email"&&v&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))m="Enter a valid email address.";else if(n==="description"&&v&&v.length<20)m="Please describe the project in at least 20 characters.";
+  er.textContent=m;el.setAttribute("aria-invalid",!!m);if(m)ok=false});
+ if(!ok){$("[aria-invalid=true]",ef).focus();return}
+ SUBMIT.disabled=true;SUBMIT.textContent="Sending…";
+ try{const r=await fetch(CONFIG.apiUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(ef)))});
+  const j=await r.json().catch(()=>({}));
+  if(r.ok){$("#eqok p").textContent=j.message||"Your request has been sent.";ef.hidden=true;$("#eqok").hidden=false;ef.reset();return}
+  if(j.errors)for(const k in j.errors){const el=ef.elements[k];if(el&&el.nextElementSibling){el.nextElementSibling.textContent=j.errors[k];el.setAttribute("aria-invalid","true")}}
+  st.textContent=j.message||"Something went wrong. Please try again or email "+CONFIG.email+"."}
+ catch{st.textContent="Could not reach the server. Please try again or email "+CONFIG.email+"."}
+ finally{SUBMIT.disabled=false;SUBMIT.textContent="Send project request"}});
+
+/* reveal + back to top */
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rv.unobserve(e.target)}}),{threshold:.12});
+$$(".rv").forEach(el=>rv.observe(el));
+const tb=$("#top");addEventListener("scroll",()=>tb.classList.toggle("show",scrollY>600),{passive:true});
+tb.onclick=()=>scrollTo({top:0});
+
+/* typing */
+(function(){const el=$("#type");if(RM){el.textContent=ROLES.join(" · ");return}let i=0,j=0,del=false;
+ (function t(){const w=ROLES[i];el.textContent=w.slice(0,j);if(!del&&j===w.length){del=true;return setTimeout(t,1400)}
+  if(del&&j===0){del=false;i=(i+1)%ROLES.length}j+=del?-1:1;setTimeout(t,del?35:70)})()})();
+
+/* starfield */
+function field(cv,n,warp){const c=cv.getContext("2d");let w,h,S=[],sp=0.15,raf;
+ const rs=()=>{w=cv.width=innerWidth;h=cv.height=innerHeight};rs();addEventListener("resize",rs);
+ for(let i=0;i<n;i++)S.push({x:Math.random()*w,y:Math.random()*h,z:Math.random()*w,r:Math.random()*1.4+.3,c:["#fff","#9fb4ff","#4fd8ff","#b79bff"][i%4]});
+ function d(){c.clearRect(0,0,w,h);for(const s of S){if(warp){s.z-=sp;if(s.z<=0)s.z=w;const k=128/s.z,x=(s.x-w/2)*k+w/2,y=(s.y-h/2)*k+h/2;c.fillStyle=s.c;c.fillRect(x,y,Math.min(3,k*1.5),Math.min(3,k*1.5))}
+  else{s.y+=.04*s.r;if(s.y>h)s.y=0;c.globalAlpha=.4+.6*Math.abs(Math.sin(Date.now()/1500+s.x));c.fillStyle=s.c;c.beginPath();c.arc(s.x,s.y,s.r,0,6.3);c.fill();c.globalAlpha=1}}
+  raf=requestAnimationFrame(d)}
+ if(RM){warp=false;d();cancelAnimationFrame(raf)}else d();
+ return{boost:v=>sp=v,stop:()=>cancelAnimationFrame(raf)}}
+field($("#stars"),RM?120:140,false);
+const wf=field($("#wc"),220,true);
+$("#launch").onclick=()=>{const i=$("#intro");if(RM){i.remove();document.body.style.overflow="";return}wf.boost(40);i.classList.add("go");setTimeout(()=>{wf.stop();i.remove()},950);scrollTo(0,0)};
+$("#launch").focus();
+</script>
+</body>
+</html>
