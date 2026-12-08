@@ -3,425 +3,266 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b4ea8">
 <title>Shivanand Devakate | Freelance AI/ML Engineer &amp; Python Developer</title>
 <meta name="description" content="Freelance AI/ML engineer and Python developer. Hire Shivanand Devakate for AI/ML, LLM, RAG, Django and FastAPI projects.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
 <style>
-:root{--void:#05060f;--mid:#0b1030;--violet:#8a6bff;--cyan:#4fd8ff;--txt:#e7eaff;--mute:#a3a9d4;--glass:rgba(20,24,60,.55);--line:rgba(140,150,255,.22);--serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*,*::before,*::after{box-sizing:inherit}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:radial-gradient(ellipse at 20% 0,#1a1050 0,transparent 50%),radial-gradient(ellipse at 90% 40%,#0d2a55 0,transparent 45%),var(--void);color:var(--txt);font:16px/1.65 var(--sans);overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
-#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
-main,header,footer{position:relative;z-index:1}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
-.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-section{padding:96px 0}
-.sh{margin-bottom:40px}.sh h2{font-size:clamp(1.9rem,4vw,2.6rem)}.sh p{color:var(--mute);margin:8px 0 0}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--txt);font:inherit;font-weight:600;cursor:pointer;transition:.25s}
-.btn:hover{border-color:var(--cyan);box-shadow:0 0 22px rgba(79,216,255,.3)}
-.btn.p{background:linear-gradient(135deg,var(--violet),#4a7dff);border-color:transparent}
-.btn[aria-disabled=true]{opacity:.55;cursor:not-allowed}
-.card{background:var(--glass);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:24px}
-/* intro */
-#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at center,#1b1260,var(--void) 70%);transition:opacity .9s,transform .9s}
-#intro.go{opacity:0;transform:scale(3);pointer-events:none}
-#intro h1{font-size:clamp(2.4rem,8vw,5rem);text-shadow:0 0 40px rgba(138,107,255,.7)}
-#intro p{color:var(--mute);font-size:1.15rem;margin:14px 0 34px}
-#intro canvas{position:absolute;inset:0;z-index:-1}
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(5,6,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-.logo{font-family:var(--serif);font-size:1.3rem;font-weight:700}
-.links{display:flex;gap:22px;align-items:center}
-.links a.l{position:relative;color:var(--mute);font-size:.95rem;padding:4px 0;transition:.2s}
-.links a.l::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--cyan);box-shadow:0 0 8px var(--cyan);transition:.25s}
-.links a.l:hover,.links a.l.on{color:var(--txt)}.links a.l:hover::after,.links a.l.on::after{width:100%}
-.burger{display:none;background:none;border:1px solid var(--line);color:var(--txt);border-radius:10px;width:44px;height:40px;font-size:1.3rem;cursor:pointer}
-@media(max-width:900px){.burger{display:block}.links{position:absolute;top:66px;left:0;right:0;flex-direction:column;background:rgba(5,6,15,.96);padding:18px;gap:16px;display:none;border-bottom:1px solid var(--line)}.links.open{display:flex}}
-/* hero */
-#home{min-height:calc(100vh - 66px);display:flex;align-items:center;padding:60px 0}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.hi{color:var(--cyan);letter-spacing:.14em;font-size:.9rem;margin:0 0 10px}
-.hero h1{font-size:clamp(2.4rem,6.4vw,4.6rem)}
-.role{font-family:var(--serif);font-size:1.5rem;color:var(--violet);margin:14px 0 4px}
-.type{min-height:2em;color:var(--cyan);font-size:1.1rem}.type::after{content:"|";animation:bl 1s steps(1) infinite}
-@keyframes bl{50%{opacity:0}}
-.hero p.d{color:var(--mute);max-width:54ch}
-.row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
-.soc{display:flex;gap:10px}.soc a{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;transition:.25s}.soc a:hover{border-color:var(--cyan);transform:translateY(-3px)}
-.orb{position:relative;width:min(340px,80vw);aspect-ratio:1;margin:auto}
-.orb .ring{position:absolute;inset:-6%;border:1px solid rgba(138,107,255,.5);border-radius:50%;animation:sp 24s linear infinite}
-.orb .ring.b{inset:-18%;border-color:rgba(79,216,255,.35);animation-duration:38s;animation-direction:reverse;border-style:dashed}
-.orb .ring i{position:absolute;top:-9px;left:50%;width:18px;height:18px;border-radius:50%;background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
-.orb .ph{position:absolute;inset:0;border-radius:50%;overflow:hidden;border:3px solid var(--violet);box-shadow:0 0 60px rgba(138,107,255,.5);background:linear-gradient(145deg,#1b1260,#0b2a55);display:grid;place-items:center}
-.orb .ph img{width:100%;height:100%;object-fit:cover}
-.orb .ph span{font-family:var(--serif);font-size:4.5rem;color:var(--txt)}
-.fi{position:absolute;font-size:1.5rem;animation:fl 6s ease-in-out infinite}
-@keyframes sp{to{transform:rotate(360deg)}}@keyframes fl{50%{transform:translateY(-12px)}}
-@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:left}.orb{order:-1;margin:20px auto 40px;width:min(250px,70vw)}}
-/* about etc */
-.about{display:grid;grid-template-columns:1.4fr 1fr;gap:30px}.about p{color:var(--mute);margin:0 0 16px}
-.info{display:grid;gap:14px}.info .card{padding:16px 20px}.info b{display:block;color:var(--cyan);font-size:.85rem;margin-bottom:2px}
-@media(max-width:800px){.about{grid-template-columns:1fr}}
-.tl{position:relative;padding-left:34px;display:grid;gap:26px}.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--violet),var(--cyan))}
-.tl .card{position:relative}.tl .card::before{content:"";position:absolute;left:-34px;top:28px;width:18px;height:18px;border-radius:50%;background:var(--void);border:3px solid var(--cyan);box-shadow:0 0 14px var(--cyan)}
-.tl h3{font-size:1.3rem}.tl .m{color:var(--mute);font-size:.95rem;margin:4px 0}.tl .yr{color:var(--violet);font-weight:600}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.skills h3{font-size:1.15rem;margin-bottom:14px}.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{padding:6px 13px;border-radius:999px;border:1px solid var(--line);font-size:.9rem;color:var(--txt);background:rgba(138,107,255,.08);transition:.2s}.chip:hover{border-color:var(--cyan);background:rgba(79,216,255,.12);transform:translateY(-2px)}
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.proj .card{display:flex;flex-direction:column;gap:12px;transition:.25s}.proj .card:hover{border-color:var(--cyan);box-shadow:0 0 30px rgba(79,216,255,.15)}
-.proj .ic{font-size:2rem}.proj h3{font-size:1.3rem}.proj p{color:var(--mute);margin:0;flex:1}
-.proj .row{margin:6px 0 0}.btn.s{padding:8px 16px;font-size:.9rem}
-.cert{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.cert b{display:block;font-family:var(--serif);font-size:1.1rem;margin-bottom:6px}.cert span{color:var(--cyan);font-size:.9rem}
-.gh{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:800px){.gh{grid-template-columns:1fr}}
-.gh p{color:var(--mute)}
-dialog{border:1px solid var(--line);border-radius:20px;background:#0c1033;color:var(--txt);max-width:620px;width:calc(100% - 32px);padding:30px}
-dialog::backdrop{background:rgba(2,3,10,.75);backdrop-filter:blur(4px)}
-dialog h3{font-size:1.6rem;margin-bottom:12px}dialog h4{color:var(--cyan);margin:18px 0 6px;font-size:1rem}dialog p,dialog li{color:var(--mute)}dialog ul{padding-left:20px;margin:0}
-.x{float:right;background:none;border:1px solid var(--line);color:var(--txt);border-radius:50%;width:36px;height:36px;cursor:pointer;font-size:1rem}
-.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}@media(max-width:800px){.contact{grid-template-columns:1fr}}
-.contact ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}.contact li a{color:var(--cyan)}
-form{display:grid;gap:14px}label{font-size:.9rem;color:var(--mute);display:grid;gap:6px}
-input,textarea,select{font:inherit;color:var(--txt);background:rgba(5,6,15,.6);border:1px solid var(--line);border-radius:12px;padding:11px 14px;width:100%}
-input:focus,textarea:focus,select:focus{outline:2px solid var(--cyan);border-color:transparent}
-.err{color:#ff8a9b;font-size:.82rem;min-height:1em}.st{font-size:.92rem;color:var(--mute)}
-footer{border-top:1px solid var(--line);padding:36px 0;text-align:center;color:var(--mute)}footer .soc{justify-content:center;margin:16px 0}
-.top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--txt);cursor:pointer;opacity:0;pointer-events:none;transition:.3s}.top.show{opacity:1;pointer-events:auto}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-.av{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.88rem;color:var(--mute);margin:0 0 14px}.av i{width:9px;height:9px;border-radius:50%;background:#3ddc97;box-shadow:0 0 10px #3ddc97}.av.off i{background:#ff8a9b;box-shadow:none}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}option{background:#0c1033}input[type=date]{color-scheme:dark}#dq{max-width:680px}.links .btn.s{padding:7px 14px}
-.rate{display:flex;flex-direction:row-reverse;justify-content:flex-end}.rate input{position:absolute;opacity:0;width:1px;height:1px;padding:0}.rate label{display:block;font-size:2rem;line-height:1;padding:0 3px;color:var(--line);cursor:pointer}.rate input:checked~label,.rate label:hover,.rate label:hover~label{color:#ffc857}.rate input:focus-visible+label{outline:2px solid var(--cyan);border-radius:6px}.sg{color:#ffc857;letter-spacing:2px}.sg i{font-style:normal;color:var(--line)}.cert .card p{color:var(--txt)}
+:root{--g:#3ddc97;--tx:#f2f7ff;--mu:#c3d6f2;--gl:rgba(255,255,255,.11);--bd:rgba(255,255,255,.26)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%}
+body{font:15px/1.6 Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:#0b4ea8;overflow:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.bg{position:fixed;inset:0;overflow:hidden;background:radial-gradient(circle at 15% 10%,#2a7de0,transparent 55%),radial-gradient(circle at 90% 95%,#06306f,transparent 55%),linear-gradient(135deg,#0b5bbd,#083a85)}
+.bg i{position:absolute;background:rgba(255,255,255,.06);animation:fl 18s ease-in-out infinite}
+.bg i:nth-child(1){width:520px;height:420px;left:-80px;top:-60px;clip-path:polygon(0 20%,70% 0,100% 60%,35% 100%)}
+.bg i:nth-child(2){width:600px;height:480px;right:-120px;top:10%;clip-path:polygon(30% 0,100% 30%,80% 100%,0 70%);animation-delay:-6s}
+.bg i:nth-child(3){width:560px;height:360px;left:25%;bottom:-120px;clip-path:polygon(0 40%,60% 0,100% 50%,50% 100%);animation-delay:-11s}
+@keyframes fl{50%{transform:translate(18px,-14px) rotate(3deg)}}
+.app{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:min(1180px,calc(100vw - 32px));height:min(780px,calc(100vh - 32px));height:min(780px,calc(100dvh - 32px));border:1px solid var(--bd);border-radius:36px;background:rgba(255,255,255,.07);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(2,20,60,.45);overflow:hidden}
+.top{position:absolute;inset:0 0 auto 0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 34px;background:rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.14);font-size:.95rem}
+.tr{display:flex;gap:10px;align-items:center}
+.ic{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);background:var(--gl);cursor:pointer}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;padding:6px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--gl);cursor:pointer}
+.pill i{width:10px;height:10px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g)}.pill i.off{background:#ff8a9b;box-shadow:none}
+nav{position:absolute;left:22px;top:calc(50% + 32px);transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;padding:14px 8px;border-radius:30px;background:rgba(255,255,255,.14);border:1px solid var(--bd);z-index:3}
+nav button{width:44px;height:44px;border-radius:50%;border:0;background:none;display:grid;place-items:center;cursor:pointer;color:#e8f1ff;transition:.25s}
+nav button:hover{background:rgba(255,255,255,.22)}nav button.on{background:rgba(255,255,255,.6);color:#0b3a7a}
+.main{position:absolute;inset:64px 0 0 104px;overflow:auto;padding:24px 30px 30px 6px}
+.view{animation:in .45s ease}@keyframes in{from{opacity:0;transform:translateY(10px)}}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.2}h2{font-size:1.7rem;margin-bottom:4px}h3{font-size:1.05rem}
+.sub{color:var(--mu);margin:0 0 20px}
+.gr{color:var(--g)}
+.gl{background:var(--gl);border:1px solid var(--bd);border-radius:20px;padding:20px}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:22px;min-height:100%}
+.hl{display:flex;flex-direction:column;gap:20px}
+.hc{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:34px;border:1px solid rgba(255,255,255,.2);border-radius:26px;background:rgba(255,255,255,.05)}
+.hc h1{font-size:clamp(1.5rem,3vw,2.4rem)}.hc p{margin:0;color:var(--mu);max-width:48ch;font-size:.92rem}
+.btn{display:inline-flex;align-items:center;gap:8px;width:max-content;padding:12px 26px;border-radius:999px;border:1px solid var(--bd);background:var(--gl);cursor:pointer;font-weight:600;font-size:.82rem;letter-spacing:.06em;transition:.25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.g{background:linear-gradient(135deg,#3ddc97,#22b3a0);border-color:transparent;box-shadow:0 0 0 7px rgba(61,220,151,.14);text-transform:uppercase}
+.btn.s{padding:7px 16px;font-size:.78rem}
+.soc{display:flex;gap:12px;flex-wrap:wrap}.soc a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.2);border:1px solid var(--bd);transition:.25s}.soc a:hover{background:rgba(255,255,255,.4);transform:translateY(-3px)}
+.ph{border-radius:26px;overflow:hidden;border:1px solid var(--bd);background:linear-gradient(160deg,#4f90d8,#1f5fb8);display:grid;place-items:center;min-height:360px}
+.ph img{width:100%;height:100%;object-fit:cover}.ph span{font-size:4rem;font-weight:600;opacity:.85}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.gl p{margin:6px 0 10px;color:var(--mu);font-size:.9rem}.gl .e{font-size:1.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}.chips span{font-size:.78rem;padding:4px 11px;border-radius:999px;border:1px solid var(--bd);background:rgba(255,255,255,.1)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+.k{color:var(--g);font-size:.78rem;display:block}
+.mt{margin-top:18px}
+a.l{color:var(--g)}
+ul.cl{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
+dialog{background:#0d4192;color:var(--tx);border:1px solid var(--bd);border-radius:22px;max-width:640px;width:calc(100% - 28px);padding:26px;max-height:92vh}
+dialog::backdrop{background:rgba(3,15,45,.7);backdrop-filter:blur(4px)}
+.x{float:right;width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);background:none;cursor:pointer}
+form{display:grid;gap:12px;margin-top:10px}label{font-size:.84rem;color:var(--mu);display:grid;gap:5px}
+input,select,textarea{font:inherit;color:#fff;background:rgba(255,255,255,.1);border:1px solid var(--bd);border-radius:12px;padding:10px 13px;width:100%;color-scheme:dark}
+option{background:#0d4192}input:focus,select:focus,textarea:focus{outline:2px solid var(--g);border-color:transparent}
+.err{color:#ffb3bd;font-size:.8rem;min-height:1em}.st{font-size:.9rem;color:var(--mu)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.rate{display:flex;flex-direction:row-reverse;justify-content:flex-end}.rate input{position:absolute;opacity:0;width:1px;height:1px;padding:0}.rate label{font-size:2rem;line-height:1;padding:0 3px;color:rgba(255,255,255,.3);cursor:pointer;display:block}.rate input:checked~label,.rate label:hover,.rate label:hover~label{color:#ffc857}.rate input:focus-visible+label{outline:2px solid var(--g);border-radius:6px}
+.sg{color:#ffc857;letter-spacing:2px}
+@media(max-width:860px){
+ .app{border-radius:24px}.top{padding:0 18px}
+ nav{left:50%;top:auto;bottom:10px;transform:translateX(-50%);flex-direction:row;padding:7px 10px;gap:4px}nav button{width:40px;height:40px}
+ .main{inset:64px 0 78px 0;padding:16px}
+ .hero,.two{grid-template-columns:1fr}.ph{order:-1;min-height:260px;max-height:300px}.hc{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<canvas id="stars" aria-hidden="true"></canvas>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="app">
+ <div class="top"><span>Hi, Welcome!</span><div class="tr"><button class="ic" id="snd" type="button" aria-label="Toggle sound" title="Sound on/off">🔊</button><button class="pill" type="button" data-hire="">Contact me <i id="dot"></i></button></div></div>
+ <nav id="nav" aria-label="Main"></nav>
+ <main class="main">
+  <section class="view" id="v-home"><div class="hero">
+   <div class="hl">
+    <div class="hc">
+     <h1><span class="gr">AI/ML</span> Engineering and Dev: Turning Ideas into Intelligent Products</h1>
+     <p>I'm <span class="gr">Shivanand Devakate</span>, a freelance AI/ML engineer and Python developer based in Bengaluru. I build AI/ML apps, LLM and RAG solutions, and FastAPI/Django backends that work in the real world.</p>
+     <button class="btn g" type="button" data-go="projects">Explore my portfolio →</button>
+    </div>
+    <div class="soc" id="soc"></div>
+   </div>
+   <div class="ph" id="ph"><span>SD</span></div>
+  </div></section>
 
-<div id="intro" role="dialog" aria-label="Welcome">
-  <canvas id="wc" aria-hidden="true"></canvas>
-  <div>
-    <h1>Welcome to My Universe</h1>
-    <p>Freelance AI/ML Engineer &amp; Python Developer</p>
-    <button class="btn p" id="launch">Launch My Portfolio</button>
-  </div>
+  <section class="view" id="v-about" hidden>
+   <h2>About Me</h2><p class="sub">The developer behind the code</p>
+   <div class="two">
+    <div class="gl"><p>I'm Shivanand Devakate, a Computer Science Engineering graduate from Government Engineering College, Chamarajanagar. My interests include Generative AI, machine learning, Python development, and building intelligent applications.</p><p>I enjoy exploring how large language models, embeddings, vector databases and retrieval-augmented generation solve real-world problems, and I now take freelance projects building useful AI-powered products for clients.</p><button class="btn g" type="button" data-hire="">Hire me</button></div>
+    <div class="gl"><h3>Education</h3><p><b>B.E. Computer Science and Engineering</b><br>Government Engineering College, Chamarajanagar (VTU)<br><span class="k">2022–2026 · CGPA 8.0/10</span></p><p><b>Pre-University, PCMB</b><br>Chaitanya Science PU College, Vijayapura<br><span class="k">2020–2022 · 85%</span></p></div>
+   </div>
+   <h3 class="mt">Certifications &amp; Learning</h3><div class="grid mt" id="ct"></div>
+  </section>
+
+  <section class="view" id="v-skills" hidden><h2>Tech Arsenal</h2><p class="sub">Tools I work with, grouped by area.</p><div class="grid" id="sk"></div></section>
+  <section class="view" id="v-projects" hidden><h2>Projects</h2><p class="sub">Practical applications built while exploring AI and software engineering.</p><div class="grid" id="pj"></div></section>
+  <section class="view" id="v-services" hidden><h2>Services</h2><p class="sub">What I can build for you.</p><div class="grid" id="sv"></div></section>
+
+  <section class="view" id="v-contact" hidden>
+   <h2>Let's Build Something Intelligent</h2><p class="sub">Send your requirements and I'll reply by email.</p>
+   <div class="two">
+    <div class="gl"><h3>Get in touch</h3><ul class="cl"><li>Email: <a class="l" id="ml"></a></li><li>LinkedIn: <a class="l" id="li" target="_blank" rel="noopener">Shivanand Devakate</a></li><li>GitHub: <a class="l" id="gh" target="_blank" rel="noopener">shivanand-1</a></li><li>Location: Bengaluru, Karnataka, India</li></ul><div class="row"><button class="btn g" type="button" data-hire="">Hire me</button><span id="rs"></span></div></div>
+    <div class="gl"><h3>Client reviews</h3><p id="rsum"></p><div id="ts"></div><button class="btn s" type="button" data-review>★ Write a review</button></div>
+   </div>
+   <p class="sub mt"><a class="l" href="classic.html">View the full classic version →</a></p>
+  </section>
+ </main>
 </div>
 
-<header>
-<nav aria-label="Main">
-  <div class="wrap">
-    <a href="#home" class="logo">Shiva</a>
-    <button class="burger" id="bg" aria-label="Toggle menu" aria-expanded="false" aria-controls="lk">☰</button>
-    <div class="links" id="lk"></div>
-  </div>
-</nav>
-</header>
-
-<main>
-<section id="home"><div class="wrap hero">
-  <div>
-    <p class="av" id="av"></p>
-    <p class="hi">HELLO, WORLD! I'M</p>
-    <h1>SHIVANAND DEVAKATE</h1>
-    <div class="role">Freelance AI/ML Engineer &amp; Python Developer</div>
-    <div class="type" id="type" aria-live="off"></div>
-    <p class="d">I build AI/ML applications, LLM and RAG solutions, and Django/FastAPI backends for clients who need practical, working software. Tell me what you need and I'll reply by email.</p>
-    <div class="row"><button class="btn p" type="button" data-hire="">Hire Me</button><a class="btn" href="#projects">View Projects</a><span data-resume></span></div>
-    <div class="soc" data-social></div>
-  </div>
-  <div class="orb">
-    <div class="ring"><i></i></div><div class="ring b"><i></i></div>
-    <div class="ph" id="ph"><span>SD</span></div>
-    <span class="fi" style="top:-4%;right:2%">🧠</span><span class="fi" style="bottom:6%;left:-8%;animation-delay:-2s">🐍</span><span class="fi" style="bottom:-6%;right:10%;animation-delay:-4s">⚡</span>
-  </div>
-</div></section>
-
-<section id="about"><div class="wrap">
-  <div class="sh rv"><h2>About Me</h2><p>The Developer Behind the Code</p></div>
-  <div class="about rv">
-    <div>
-      <p>I'm Shivanand Devakate, a Computer Science Engineering graduate from Government Engineering College, Chamarajanagar. My primary interests include Generative AI, machine learning, Python development, and building intelligent applications.</p>
-      <p>I enjoy exploring how large language models, embeddings, vector databases, and retrieval-augmented generation can solve real-world problems.</p>
-      <p>Through personal projects, I continue to strengthen my technical skills and develop practical applications. I now take on freelance projects where I can apply these skills to build useful AI-powered products for clients.</p>
-    </div>
-    <div class="info">
-      <div class="card"><b>Education</b>B.E. Computer Science and Engineering</div>
-      <div class="card"><b>Primary Language</b>Python</div>
-      <div class="card"><b>Interests</b>GenAI, LLMs, RAG, Machine Learning</div>
-      <div class="card"><b>Work</b>Freelance AI/ML and Python projects</div>
-    </div>
-  </div>
-</div></section>
-
-<section id="services"><div class="wrap">
-  <div class="sh rv"><h2>Services</h2><p>What I can build for you.</p></div>
-  <div class="proj rv" id="sv"></div>
-</div></section>
-
-<section id="education"><div class="wrap">
-  <div class="sh rv"><h2>Education</h2><p>Where the journey started</p></div>
-  <div class="tl rv">
-    <div class="card"><h3>Government Engineering College, Chamarajanagar</h3><div class="m">Bachelor of Engineering, Computer Science and Engineering</div><div class="m">Visvesvaraya Technological University</div><div class="m"><span class="yr">2022–2026</span> · CGPA 8.0/10</div></div>
-    <div class="card"><h3>Chaitanya Science PU College, Vijayapura</h3><div class="m">Pre-University Education, PCMB</div><div class="m"><span class="yr">2020–2022</span> · 85%</div></div>
-  </div>
-</div></section>
-
-<section id="skills"><div class="wrap">
-  <div class="sh rv"><h2>My Tech Arsenal</h2><p>Tools I work with, grouped by area.</p></div>
-  <div class="skills rv" id="sk"></div>
-</div></section>
-
-<section id="projects"><div class="wrap">
-  <div class="sh rv"><h2>Projects From My Universe</h2><p>Practical applications built while exploring AI and software engineering.</p></div>
-  <div class="proj rv" id="pj"></div>
-</div></section>
-
-<section id="certifications"><div class="wrap">
-  <div class="sh rv"><h2>Certifications &amp; Learning</h2><p>Courses and programs completed.</p></div>
-  <div class="cert rv" id="ct"></div>
-</div></section>
-
-<section id="reviews"><div class="wrap">
-  <div class="sh rv"><h2>Client Reviews</h2><p id="rsum"></p></div>
-  <div class="cert rv" id="ts"></div>
-  <div class="rv" style="text-align:center;margin-top:26px"><button class="btn" type="button" data-review>★ Write a review</button></div>
-</div></section>
-
-<section id="github"><div class="wrap">
-  <div class="sh rv"><h2>Building, Learning, and Sharing</h2><p>Code lives on GitHub.</p></div>
-  <div class="gh rv">
-    <div class="card"><h3>GitHub profile</h3><p>shivanand-1</p><a class="btn p" data-gh target="_blank" rel="noopener">Visit my repositories</a></div>
-    <div class="card"><h3>Ongoing learning</h3><p>Deepening my work with RAG pipelines, embeddings and vector databases, and shipping small AI apps with Python, FastAPI and Streamlit. Featured repositories will appear here once the links are added.</p></div>
-  </div>
-</div></section>
-
-<section id="contact"><div class="wrap">
-  <div class="sh rv"><h2>Let's Build Something Intelligent</h2><p>Have a project in mind? Send your requirements and I'll get back to you by email.</p></div>
-  <div class="contact rv">
-    <div class="card"><h3>Get in touch</h3>
-      <ul><li>Email: <a data-mail></a></li><li>LinkedIn: <a data-li target="_blank" rel="noopener">Shivanand Devakate</a></li><li>GitHub: <a data-gh target="_blank" rel="noopener">shivanand-1</a></li><li>Location: Karnataka, India</li></ul></div>
-    <div class="card"><h3>Start a project</h3><p style="color:var(--mute)">Share your requirements through the project enquiry form. It goes straight to my inbox and you receive a confirmation email.</p><button class="btn p" type="button" data-hire="">Hire Me</button></div>
-  </div>
-</div></section>
-</main>
-
-<footer><div class="wrap">
-  <strong>Shivanand Devakate</strong>
-  <div>Freelance AI/ML Engineer &amp; Python Developer</div>
-  <div class="soc" data-social></div>
-  <div>© <span id="yr"></span> Shivanand Devakate</div>
-</div></footer>
-<button class="top" id="top" aria-label="Back to top">↑</button>
-
-<dialog id="dl" aria-labelledby="dt"></dialog>
-
-<dialog id="dr" aria-labelledby="drt">
-  <button class="x" type="button" aria-label="Close" onclick="dr.close()">✕</button>
-  <h3 id="drt">Write a review</h3>
-  <form id="rf" novalidate>
-    <label>Your name *<input name="name" autocomplete="name"><span class="err"></span></label>
-    <label>Email * (kept private, only used to verify your review)<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
-    <label>Company / role (optional)<input name="role"><span class="err"></span></label>
-    <div><div style="font-size:.9rem;color:var(--mute);margin-bottom:4px">Rating *</div>
-      <div class="rate"><input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars">★</label><input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars">★</label><input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars">★</label><input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars">★</label><input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star">★</label></div><span class="err"></span></div>
-    <label>Your review * (10 to 600 characters)<textarea name="review" rows="4"></textarea><span class="err"></span></label>
-    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn p" type="submit">Submit review</button><div class="st" id="rst" role="status"></div>
-  </form>
-  <div id="rok" hidden><h4>Thank you!</h4><p></p><button class="btn p" type="button" onclick="dr.close()">Close</button></div>
+<dialog id="dr" aria-labelledby="drt"><button class="x" type="button" aria-label="Close" onclick="dr.close()">✕</button><h3 id="drt">Write a review</h3>
+ <form id="rf" novalidate>
+  <label>Your name *<input name="name" autocomplete="name"><span class="err"></span></label>
+  <label>Email * (private, only used to verify your review)<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
+  <label>Company / role (optional)<input name="role"><span class="err"></span></label>
+  <div><div style="font-size:.84rem;color:var(--mu)">Rating *</div><div class="rate"><input type="radio" name="rating" id="r5" value="5"><label for="r5">★</label><input type="radio" name="rating" id="r4" value="4"><label for="r4">★</label><input type="radio" name="rating" id="r3" value="3"><label for="r3">★</label><input type="radio" name="rating" id="r2" value="2"><label for="r2">★</label><input type="radio" name="rating" id="r1" value="1"><label for="r1">★</label></div><span class="err"></span></div>
+  <label>Your review * (10 to 600 characters)<textarea name="review" rows="4"></textarea><span class="err"></span></label>
+  <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button class="btn g" type="submit">Submit review</button><div class="st" id="rst" role="status"></div>
+ </form>
+ <div id="rok" hidden><h3>Thank you!</h3><p></p><button class="btn g" type="button" onclick="dr.close()">Close</button></div>
 </dialog>
 
-<dialog id="dq" aria-labelledby="dqt">
-  <button class="x" type="button" aria-label="Close" onclick="dq.close()">✕</button>
-  <h3 id="dqt">Hire me for your project</h3>
-  <form id="ef" novalidate></form>
-  <div id="eqok" hidden><h4>Request sent</h4><p></p><button class="btn p" type="button" onclick="dq.close()">Close</button></div>
+<dialog id="dq" aria-labelledby="dqt"><button class="x" type="button" aria-label="Close" onclick="dq.close()">✕</button><h3 id="dqt">Hire me for your project</h3>
+ <form id="ef" novalidate></form>
+ <div id="eqok" hidden><h3>Request sent</h3><p></p><button class="btn g" type="button" onclick="dq.close()">Close</button></div>
 </dialog>
 
 <script>
-/* ===== EDIT ME: all personal config lives here ===== */
-const CONFIG={
-  email:"shivananddevakate497@gmail.com",
-  linkedin:"https://www.linkedin.com/in/shivanand-devakate",
-  github:"https://github.com/shivanand-1",
-  resume:"shivanandevakate.pdf",      // put resume.pdf in the same folder as index.html (static/)
-  photo:"jpg9.png",                 // e.g. "profile.jpg" placed next to index.html
-  apiUrl:"/api/enquiry",    // if backend is on another domain, use the full URL
-  reviewUrl:"/api/review",  // same here
-  availability:{open:true,text:"Available for freelance projects"}
-};
-const SKILLS={
-  "Programming":["Python","SQL","JavaScript","HTML","CSS"],
-  "AI and Machine Learning":["NumPy","Pandas","Matplotlib","Scikit-learn","TensorFlow","PyTorch","Machine Learning","Deep Learning","Natural Language Processing"],
-  "Generative AI":["Large Language Models","Prompt Engineering","LangChain","Retrieval-Augmented Generation (RAG)","Text Embeddings","Vector Databases","Hugging Face","Groq API"],
-  "Backend and Development":["FastAPI","Flask","Django","Streamlit","REST APIs","MySQL","SQLite"],
-  "Developer Tools":["Git","GitHub","VS Code","Jupyter Notebook"]
-};
+/* ===== EDIT ME ===== */
+const CONFIG={email:"shivananddevakate497@gmail.com",linkedin:"https://www.linkedin.com/in/shivanand-devakate",github:"https://github.com/shivanand-1",
+ resume:"shivanandevakate.pdf",photo:"jpg9.png",apiUrl:"/api/enquiry",reviewUrl:"/api/review",availability:{open:true}};
+const SKILLS={"Programming":["Python","SQL","JavaScript","HTML","CSS"],
+ "AI and Machine Learning":["NumPy","Pandas","Matplotlib","Scikit-learn","TensorFlow","PyTorch","Machine Learning","Deep Learning","NLP"],
+ "Generative AI":["LLMs","Prompt Engineering","LangChain","RAG","Text Embeddings","Vector Databases","Hugging Face","Groq API"],
+ "Backend and Development":["FastAPI","Flask","Django","Streamlit","REST APIs","MySQL","SQLite"],
+ "Developer Tools":["Git","GitHub","VS Code","Jupyter Notebook"]};
 const PROJECTS=[
- {icon:"🥗",name:"AI Nutrition Detection System",repo:"",demo:"",
-  desc:"An AI-powered nutrition application designed to identify food items from meal images and estimate nutritional information such as calories, protein, carbohydrates, and fats.",
-  tech:["Python","YOLOv8","FastAPI","Streamlit","Machine Learning"],
-  problem:"Tracking nutrition by hand is slow. This app reads a meal photo and estimates its nutritional content.",
-  approach:"A YOLOv8 model detects food items, a FastAPI backend serves predictions, and a Streamlit interface lets users upload images.",
-  features:["Food detection from images","Nutritional information estimation","API-based backend architecture","User-friendly interface"],planned:[]},
- {icon:"🎬",name:"YouTube Video Summarizer",repo:"",demo:"",
-  desc:"An AI-powered application designed to transcribe YouTube videos and generate concise summaries using speech recognition and large language models.",
-  tech:["Python","Whisper","yt-dlp","FFmpeg","LangChain","Groq API","Streamlit"],
-  problem:"Long videos take time to watch. This tool turns them into short summaries.",
-  approach:"yt-dlp and FFmpeg fetch the audio, Whisper transcribes it, LangChain chunks the text, and an LLM via the Groq API writes the summary.",
-  features:["Video transcription","Text processing and chunking","AI-generated summaries","Interactive interface"],planned:[]},
- {icon:"📚",name:"Student Study Helper",repo:"",demo:"",
-  desc:"A document-based AI study assistant designed to help students retrieve information from uploaded study materials using semantic search and retrieval-augmented generation.",
-  tech:["Python","LangChain","ChromaDB","Embeddings","RAG"],
-  problem:"Finding answers inside long study materials is tedious.",
-  approach:"Documents are split into chunks, embedded and stored in ChromaDB. Questions retrieve the most relevant chunks, which ground the generated answer.",
-  features:["Document ingestion","Text chunking","Semantic retrieval","Question answering based on document content"],planned:[]},
- {icon:"🏠",name:"Bengaluru House Price Prediction",repo:"",demo:"",
-  desc:"A machine learning application designed to estimate Bengaluru property prices using housing data and predictive modeling.",
-  tech:["Python","Pandas","Scikit-learn","Machine Learning","Streamlit"],
-  problem:"Property prices vary widely across the city and are hard to estimate.",
-  approach:"Housing data is cleaned and prepared with Pandas, models are trained and evaluated with Scikit-learn, and predictions are served through Streamlit.",
-  features:["Data preprocessing","Model training and evaluation","Price prediction interface"],planned:[]}
-];
-const CERTS=[
- ["Python and Python for Data Science","Infosys Springboard"],
- ["Python Full AIML Developer","QSpiders"],
- ["Data Science Internship Certification","YHills"],
- ["Programming Fundamentals Certification","CodeWithHarry"]
-];
-const NAV=["Home","About","Services","Skills","Projects","Reviews","Contact"];
-const ROLES=["Freelance AI/ML Engineer","Python Developer","Generative AI and LLM Apps","RAG Chatbot Developer"];
+ ["🥗","AI Nutrition Detection System","Identifies food items from meal images and estimates calories, protein, carbohydrates and fats.",["Python","YOLOv8","FastAPI","Streamlit"]],
+ ["🎬","YouTube Video Summarizer","Transcribes YouTube videos with speech recognition and writes concise summaries using LLMs.",["Whisper","yt-dlp","LangChain","Groq API","Streamlit"]],
+ ["📚","Student Study Helper","Document-based study assistant using semantic search and retrieval-augmented generation.",["LangChain","ChromaDB","Embeddings","RAG"]],
+ ["🏠","Bengaluru House Price Prediction","Machine learning app that estimates Bengaluru property prices from housing data.",["Pandas","Scikit-learn","Streamlit"]]];
+const CERTS=[["Python and Python for Data Science","Infosys Springboard"],["Python Full AIML Developer","QSpiders"],["Data Science Internship Certification","YHills"],["Programming Fundamentals Certification","CodeWithHarry"]];
 const SERVICES=[
- ["🤖","AI/ML Application Development","End-to-end machine learning applications, from data preparation and model training to a usable interface or API.",["Python","Scikit-learn","TensorFlow","PyTorch","Streamlit"]],
- ["✨","Generative AI and LLM Integration","Add LLM features such as summarisation, extraction and assistants to your product or workflow.",["LLMs","Prompt Engineering","LangChain","Groq API","Hugging Face"]],
- ["💬","RAG-based Chatbot Development","Chatbots that answer from your own documents using embeddings and semantic retrieval.",["RAG","Embeddings","ChromaDB","LangChain","FastAPI"]],
- ["🐍","Python Backend Development","Clean, maintainable Python backends, APIs and automation scripts.",["Python","REST APIs","SQL","MySQL","SQLite"]],
- ["⚡","Django and FastAPI Development","Web backends and APIs built with Django or FastAPI.",["Django","FastAPI","Flask","REST APIs","Git"]],
- ["📊","Data Analysis and Machine Learning Solutions","Data cleaning, analysis and predictive models that turn raw data into decisions.",["Pandas","NumPy","Matplotlib","Scikit-learn","SQL"]]
-];
-const REVIEWS=[]; /* add only genuine, approved reviews: [rating 1-5,"review text","Client name","Role, Company"] */
-const FIELDS=[["name","Your name",1],["company","Company (optional)"],["email","Email address",1,"email"],["phone","Phone number (optional)",0,"tel"],["title","Project title",1],["category","Project category",1,"select"],["description","Project description",1,"textarea"],["technologies","Required technologies (optional)"],["budget","Estimated budget (e.g. INR 20,000-50,000)",1],["deadline","Project deadline",1,"date"],["extra","Additional requirements (optional)",0,"textarea"]];
+ ["🤖","AI/ML Application Development","End-to-end ML applications, from data preparation and model training to a usable interface or API.",["Python","Scikit-learn","TensorFlow","PyTorch"]],
+ ["✨","Generative AI and LLM Integration","Add LLM features such as summarisation, extraction and assistants to your product or workflow.",["LLMs","Prompt Engineering","LangChain","Groq API"]],
+ ["💬","RAG-based Chatbot Development","Chatbots that answer from your own documents using embeddings and semantic retrieval.",["RAG","Embeddings","ChromaDB","FastAPI"]],
+ ["🐍","Python Backend Development","Clean, maintainable Python backends, APIs and automation scripts.",["Python","REST APIs","SQL","MySQL"]],
+ ["⚡","Django and FastAPI Development","Web backends and APIs built with Django or FastAPI.",["Django","FastAPI","Flask","Git"]],
+ ["📊","Data Analysis and Machine Learning Solutions","Data cleaning, analysis and predictive models that turn raw data into decisions.",["Pandas","NumPy","Matplotlib","SQL"]]];
+const REVIEWS=[]; /* genuine approved reviews only: [rating 1-5,"text","Client name","Role, Company"] */
+const FIELDS=[["name","Your name",1],["company","Company (optional)"],["email","Email address",1,"email"],["phone","Phone (optional)",0,"tel"],["title","Project title",1],["category","Project category",1,"select"],["description","Project description (min 20 characters)",1,"textarea"],["technologies","Required technologies (optional)"],["budget","Estimated budget (e.g. INR 20,000-50,000)",1],["deadline","Deadline",1,"date"],["extra","Additional requirements (optional)",0,"textarea"]];
 /* ===== end config ===== */
 
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const chips=a=>`<div class="chips">${a.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`;
+const I=(d)=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
 const ICON={
- gh:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>',
- li:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>',
- ml:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'};
+ home:I('<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'),
+ about:I('<circle cx="12" cy="7" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>'),
+ skills:I('<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'),
+ projects:I('<path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'),
+ services:I('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>'),
+ contact:I('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/>'),
+ gh:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>',
+ li:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>',
+ ml:I('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>'),
+ cv:I('<path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M12 12v6m0 0-3-3m3 3 3-3"/>')};
+const NAV=[["home","Home"],["about","About"],["skills","Skills"],["projects","Projects"],["services","Services"],["contact","Contact"]];
 
-/* nav */
-$("#lk").innerHTML=NAV.map(n=>`<a class="l" href="#${n.toLowerCase()}">${n}</a>`).join("")+'<button class="btn s p" type="button" data-hire="">Hire Me</button><span data-resume></span>';
-const bg=$("#bg"),lk=$("#lk");
-bg.onclick=()=>{const o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o);bg.textContent=o?"✕":"☰"};
-$$("#lk a").forEach(a=>a.addEventListener("click",()=>{lk.classList.remove("open");bg.setAttribute("aria-expanded","false");bg.textContent="☰"}));
-const secs=NAV.map(n=>$("#"+n.toLowerCase()));
-const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#lk a.l").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
-secs.forEach(s=>spy.observe(s));
+/* ---- sounds (Web Audio, no files; starts only after a click/tap) ---- */
+let AC,on=true;try{on=localStorage.getItem("snd")!=="0"}catch{}
+function tone(f,d=.08,ty="sine",v=.05,f2){if(!on)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();const t=AC.currentTime,o=AC.createOscillator(),g=AC.createGain();o.type=ty;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d)}catch{}}
+const S={hover:()=>tone(700,.04,"sine",.015),click:()=>tone(520,.09,"triangle",.05,780),
+ nav:()=>{tone(440,.1,"sine",.05,660);setTimeout(()=>tone(660,.13,"sine",.04,900),70)},
+ ok:()=>[523,659,784,1046].forEach((f,i)=>setTimeout(()=>tone(f,.2,"sine",.05),i*110)),
+ err:()=>tone(220,.22,"sawtooth",.035,120)};
+const sb=$("#snd");sb.textContent=on?"🔊":"🔇";
+sb.onclick=()=>{on=!on;try{localStorage.setItem("snd",on?"1":"0")}catch{}sb.textContent=on?"🔊":"🔇";if(on)S.click()};
+let lt=null;
+document.addEventListener("pointerover",e=>{const t=e.target.closest("button,a");if(t&&t!==lt){lt=t;if(!t.closest("#nav"))S.hover()}else if(!t)lt=null});
+document.addEventListener("click",e=>{if(e.target.closest("#snd")||e.target.closest("#nav"))return;if(e.target.closest("button,a"))S.click()});
 
-/* config-driven bits */
-$$("[data-social]").forEach(c=>c.innerHTML=`<a href="${CONFIG.github}" target="_blank" rel="noopener" aria-label="GitHub">${ICON.gh}</a><a href="${CONFIG.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${ICON.li}</a><a href="mailto:${CONFIG.email}" aria-label="Email">${ICON.ml}</a>`);
-$$("[data-gh]").forEach(a=>{a.href=CONFIG.github+(a.classList.contains("btn")?"?tab=repositories":"")});
-$$("[data-li]").forEach(a=>a.href=CONFIG.linkedin);
-$$("[data-mail]").forEach(a=>{a.href="mailto:"+CONFIG.email;a.textContent=CONFIG.email});
-$$("[data-resume]").forEach(s=>{s.outerHTML=CONFIG.resume?`<a class="btn s" href="${esc(CONFIG.resume)}" download>Download Resume</a>`:`<button class="btn s" type="button" aria-disabled="true" title="Add your PDF and set CONFIG.resume to enable this" onclick="alert('Resume not added yet. Place your PDF next to index.html and set CONFIG.resume.')">Download Resume</button>`});
-$("#yr").textContent=new Date().getFullYear();
+/* ---- views ---- */
+$("#nav").innerHTML=NAV.map(([k,n])=>`<button type="button" data-k="${k}" aria-label="${n}" title="${n}">${ICON[k]}</button>`).join("");
+function go(k,quiet){if(!NAV.some(n=>n[0]===k))k="home";
+ $$(".view").forEach(v=>v.hidden=v.id!=="v-"+k);
+ $$("#nav button").forEach(b=>{const o=b.dataset.k===k;b.classList.toggle("on",o);o?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
+ $(".main").scrollTop=0;try{history.replaceState(null,"","#"+k)}catch{}if(!quiet)S.nav()}
+$("#nav").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(b)go(b.dataset.k)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
+addEventListener("hashchange",()=>go(location.hash.slice(1),true));
+
+/* ---- content ---- */
+$("#soc").innerHTML=`<a href="${CONFIG.github}" target="_blank" rel="noopener" aria-label="GitHub">${ICON.gh}</a><a href="${CONFIG.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${ICON.li}</a><a href="mailto:${CONFIG.email}" aria-label="Email">${ICON.ml}</a>`+(CONFIG.resume?`<a href="${esc(CONFIG.resume)}" download aria-label="Download resume" title="Download resume">${ICON.cv}</a>`:"");
+$("#ml").href="mailto:"+CONFIG.email;$("#ml").textContent=CONFIG.email;$("#li").href=CONFIG.linkedin;$("#gh").href=CONFIG.github;
+$("#rs").innerHTML=CONFIG.resume?`<a class="btn" href="${esc(CONFIG.resume)}" download>Download resume</a>`:"";
+$("#dot").className=CONFIG.availability.open?"":"off";
+$("#ct").innerHTML=CERTS.map(c=>`<div class="gl"><h3>${c[0]}</h3><span class="k">${c[1]}</span></div>`).join("");
+$("#sk").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="gl"><h3>${k}</h3>${chips(v)}</div>`).join("");
+$("#pj").innerHTML=PROJECTS.map(p=>`<article class="gl"><div class="e" aria-hidden="true">${p[0]}</div><h3>${p[1]}</h3><p>${p[2]}</p>${chips(p[3])}<div class="row"><a class="btn s" target="_blank" rel="noopener" href="${CONFIG.github}?tab=repositories">GitHub</a></div></article>`).join("");
+$("#sv").innerHTML=SERVICES.map(v=>`<article class="gl"><div class="e" aria-hidden="true">${v[0]}</div><h3>${v[1]}</h3><p>${v[2]}</p>${chips(v[3])}<div class="row"><button class="btn s g" type="button" data-hire="${esc(v[1])}">Hire me</button></div></article>`).join("");
 if(CONFIG.photo){const i=new Image();i.alt="Shivanand Devakate";i.onload=()=>{$("#ph").innerHTML="";$("#ph").append(i)};i.src=CONFIG.photo}
+const stars=n=>`<span class="sg" role="img" aria-label="${n} out of 5 stars">${"★".repeat(n)}${"☆".repeat(5-n)}</span>`;
+if(REVIEWS.length){const a=REVIEWS.reduce((s,r)=>s+r[0],0)/REVIEWS.length;$("#rsum").innerHTML=`${stars(Math.round(a))} ${a.toFixed(1)} from ${REVIEWS.length} review${REVIEWS.length>1?"s":""}`;
+ $("#ts").innerHTML=REVIEWS.map(r=>`<p>“${esc(r[1])}”<br><b>${esc(r[2])}</b> ${esc(r[3]||"")}</p>`).join("")}
+else $("#rsum").textContent="No reviews yet. Worked with me? I'd love your feedback.";
 
-/* skills, certs, projects */
-$("#sk").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="card"><h3>${k}</h3><div class="chips">${v.map(s=>`<span class="chip">${s}</span>`).join("")}</div></div>`).join("");
-$("#ct").innerHTML=CERTS.map(c=>`<div class="card"><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
-$("#pj").innerHTML=PROJECTS.map((p,i)=>`<article class="card"><div class="ic" aria-hidden="true">${p.icon}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="chips">${p.tech.map(t=>`<span class="chip">${t}</span>`).join("")}</div><div class="row"><button class="btn s p" data-i="${i}">View Details</button><a class="btn s" target="_blank" rel="noopener" href="${p.repo||CONFIG.github+'?tab=repositories'}">GitHub</a>${p.demo?`<a class="btn s" target="_blank" rel="noopener" href="${p.demo}">Live Demo</a>`:""}</div></article>`).join("");
-const dl=$("#dl");
-$("#pj").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;const p=PROJECTS[b.dataset.i];
- dl.innerHTML=`<button class="x" aria-label="Close" onclick="dl.close()">✕</button><h3 id="dt">${p.icon} ${p.name}</h3><h4>Problem</h4><p>${p.problem}</p><h4>Approach</h4><p>${p.approach}</p><h4>Technologies</h4><div class="chips">${p.tech.map(t=>`<span class="chip">${t}</span>`).join("")}</div><h4>Key features</h4><ul>${p.features.map(f=>`<li>${f}</li>`).join("")}</ul>${p.planned.length?`<h4>Planned</h4><ul>${p.planned.map(f=>`<li>${f}</li>`).join("")}</ul>`:""}`;
- dl.showModal()});
-dl.addEventListener("click",e=>{if(e.target===dl)dl.close()});
-
-/* services, availability */
-const A=CONFIG.availability;$("#av").className="av"+(A.open?"":" off");$("#av").innerHTML=`<i></i>${esc(A.open?A.text:"Currently unavailable")}`;
-$("#sv").innerHTML=SERVICES.map(v=>`<article class="card"><div class="ic" aria-hidden="true">${v[0]}</div><h3>${v[1]}</h3><p>${v[2]}</p><div class="chips">${v[3].map(t=>`<span class="chip">${t}</span>`).join("")}</div><div class="row"><button class="btn s p" type="button" data-hire="${esc(v[1])}">Hire Me</button></div></article>`).join("");
-
-/* reviews */
-const stars=n=>`<span class="sg" role="img" aria-label="${n} out of 5 stars">${"★".repeat(n)}<i>${"★".repeat(5-n)}</i></span>`;
-if(REVIEWS.length){const avg=REVIEWS.reduce((a,r)=>a+r[0],0)/REVIEWS.length;$("#rsum").innerHTML=`${stars(Math.round(avg))} ${avg.toFixed(1)} from ${REVIEWS.length} review${REVIEWS.length>1?"s":""}`;
- $("#ts").innerHTML=REVIEWS.map(r=>`<div class="card">${stars(r[0])}<p>“${esc(r[1])}”</p><b>${esc(r[2])}</b><span>${esc(r[3]||"")}</span></div>`).join("")}
-else{$("#rsum").textContent="No reviews yet. Worked with me? I'd love your feedback.";$("#ts").hidden=true}
+/* ---- review form ---- */
 const dr=$("#dr"),rf=$("#rf");
 document.addEventListener("click",e=>{if(e.target.closest("[data-review]")){rf.hidden=false;$("#rok").hidden=true;$("#rst").textContent="";dr.showModal()}});
 dr.addEventListener("click",e=>{if(e.target===dr)dr.close()});
 rf.addEventListener("submit",async e=>{e.preventDefault();const st=$("#rst");st.textContent="";let ok=true;
  const err=(n,m)=>{const el=n==="rating"?$(".rate",rf):rf.elements[n];if(el&&el.nextElementSibling){el.nextElementSibling.textContent=m;if(m)ok=false}};
- const v=n=>(rf.elements[n].value||"").trim(),rt=(new FormData(rf).get("rating"))||"";
+ const v=n=>(rf.elements[n].value||"").trim(),rt=new FormData(rf).get("rating")||"";
  err("name",v("name")?"":"This field is required.");
  err("email",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("email"))?"":"Enter a valid email address.");
  err("rating",rt?"":"Please choose a star rating.");
  err("review",v("review").length<10?"Please write at least 10 characters.":v("review").length>600?"Maximum 600 characters.":"");
- if(!ok)return;
+ if(!ok){S.err();return}
  const b=$("button[type=submit]",rf);b.disabled=true;b.textContent="Sending…";
  try{const d=Object.fromEntries(new FormData(rf));d.rating=parseInt(d.rating,10);
   const r=await fetch(CONFIG.reviewUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
   const j=await r.json().catch(()=>({}));
-  if(r.ok){$("#rok p").textContent=j.message||"Your review has been sent.";rf.hidden=true;$("#rok").hidden=false;rf.reset();return}
+  if(r.ok){$("#rok p").textContent=j.message||"Your review has been sent.";rf.hidden=true;$("#rok").hidden=false;rf.reset();S.ok();return}
   if(j.errors)for(const k in j.errors)err(k,j.errors[k]);
-  st.textContent=j.message||"Something went wrong. Please try again."}
- catch{st.textContent="Could not reach the server. Please try again later."}
+  st.textContent=j.message||"Something went wrong. Please try again.";S.err()}
+ catch{st.textContent="Could not reach the server. Please try again later.";S.err()}
  finally{b.disabled=false;b.textContent="Submit review"}});
 
-/* project enquiry */
+/* ---- project enquiry form ---- */
 const dq=$("#dq"),ef=$("#ef");
 const ctl=([n,l,r,t])=>{const a=`name="${n}" ${r?"required":""}`;
  const c=t==="select"?`<select ${a}>${[...SERVICES.map(v=>v[1]),"Other"].map(o=>`<option>${esc(o)}</option>`).join("")}</select>`:t==="textarea"?`<textarea ${a} rows="${n==="description"?5:3}"></textarea>`:`<input ${a} type="${t||"text"}" ${n==="name"?'autocomplete="name"':n==="email"?'autocomplete="email"':""}>`;
  return`<label>${l}${r?" *":""}${c}<span class="err"></span></label>`};
-ef.innerHTML=FIELDS.map(ctl).join("")+'<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn p" type="submit">Send project request</button><div class="st" id="est" role="status"></div>';
+ef.innerHTML=FIELDS.map(ctl).join("")+'<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="btn g" type="submit">Send project request</button><div class="st" id="est" role="status"></div>';
 const SUBMIT=$("button[type=submit]",ef);
 document.addEventListener("click",e=>{const b=e.target.closest("[data-hire]");if(!b)return;
  ef.hidden=false;$("#eqok").hidden=true;$("#est").textContent="";
- if(b.dataset.hire)ef.elements.category.value=b.dataset.hire;
- $$("#lk.open").forEach(()=>bg.click());dq.showModal()});
+ if(b.dataset.hire)ef.elements.category.value=b.dataset.hire;dq.showModal()});
 dq.addEventListener("click",e=>{if(e.target===dq)dq.close()});
 ef.addEventListener("submit",async e=>{e.preventDefault();const st=$("#est");st.textContent="";let ok=true;
  FIELDS.forEach(([n,l,r,t])=>{const el=ef.elements[n],er=el.nextElementSibling,v=el.value.trim();let m="";
   if(r&&!v)m="This field is required.";else if(t==="email"&&v&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))m="Enter a valid email address.";else if(n==="description"&&v&&v.length<20)m="Please describe the project in at least 20 characters.";
   er.textContent=m;el.setAttribute("aria-invalid",!!m);if(m)ok=false});
- if(!ok){$("[aria-invalid=true]",ef).focus();return}
+ if(!ok){S.err();$("[aria-invalid=true]",ef).focus();return}
  SUBMIT.disabled=true;SUBMIT.textContent="Sending…";
  try{const r=await fetch(CONFIG.apiUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(ef)))});
   const j=await r.json().catch(()=>({}));
-  if(r.ok){$("#eqok p").textContent=j.message||"Your request has been sent.";ef.hidden=true;$("#eqok").hidden=false;ef.reset();return}
+  if(r.ok){$("#eqok p").textContent=j.message||"Your request has been sent.";ef.hidden=true;$("#eqok").hidden=false;ef.reset();S.ok();return}
   if(j.errors)for(const k in j.errors){const el=ef.elements[k];if(el&&el.nextElementSibling){el.nextElementSibling.textContent=j.errors[k];el.setAttribute("aria-invalid","true")}}
-  st.textContent=j.message||"Something went wrong. Please try again or email "+CONFIG.email+"."}
- catch{st.textContent="Could not reach the server. Please try again or email "+CONFIG.email+"."}
+  st.textContent=j.message||"Something went wrong. Please try again or email "+CONFIG.email+".";S.err()}
+ catch{st.textContent="Could not reach the server. Please try again or email "+CONFIG.email+".";S.err()}
  finally{SUBMIT.disabled=false;SUBMIT.textContent="Send project request"}});
 
-/* reveal + back to top */
-const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rv.unobserve(e.target)}}),{threshold:.12});
-$$(".rv").forEach(el=>rv.observe(el));
-const tb=$("#top");addEventListener("scroll",()=>tb.classList.toggle("show",scrollY>600),{passive:true});
-tb.onclick=()=>scrollTo({top:0});
-
-/* typing */
-(function(){const el=$("#type");if(RM){el.textContent=ROLES.join(" · ");return}let i=0,j=0,del=false;
- (function t(){const w=ROLES[i];el.textContent=w.slice(0,j);if(!del&&j===w.length){del=true;return setTimeout(t,1400)}
-  if(del&&j===0){del=false;i=(i+1)%ROLES.length}j+=del?-1:1;setTimeout(t,del?35:70)})()})();
-
-/* starfield */
-function field(cv,n,warp){const c=cv.getContext("2d");let w,h,S=[],sp=0.15,raf;
- const rs=()=>{w=cv.width=innerWidth;h=cv.height=innerHeight};rs();addEventListener("resize",rs);
- for(let i=0;i<n;i++)S.push({x:Math.random()*w,y:Math.random()*h,z:Math.random()*w,r:Math.random()*1.4+.3,c:["#fff","#9fb4ff","#4fd8ff","#b79bff"][i%4]});
- function d(){c.clearRect(0,0,w,h);for(const s of S){if(warp){s.z-=sp;if(s.z<=0)s.z=w;const k=128/s.z,x=(s.x-w/2)*k+w/2,y=(s.y-h/2)*k+h/2;c.fillStyle=s.c;c.fillRect(x,y,Math.min(3,k*1.5),Math.min(3,k*1.5))}
-  else{s.y+=.04*s.r;if(s.y>h)s.y=0;c.globalAlpha=.4+.6*Math.abs(Math.sin(Date.now()/1500+s.x));c.fillStyle=s.c;c.beginPath();c.arc(s.x,s.y,s.r,0,6.3);c.fill();c.globalAlpha=1}}
-  raf=requestAnimationFrame(d)}
- if(RM){warp=false;d();cancelAnimationFrame(raf)}else d();
- return{boost:v=>sp=v,stop:()=>cancelAnimationFrame(raf)}}
-field($("#stars"),RM?120:140,false);
-const wf=field($("#wc"),220,true);
-$("#launch").onclick=()=>{const i=$("#intro");if(RM){i.remove();document.body.style.overflow="";return}wf.boost(40);i.classList.add("go");setTimeout(()=>{wf.stop();i.remove()},950);scrollTo(0,0)};
-$("#launch").focus();
+go(location.hash.slice(1),true);
 </script>
 </body>
 </html>
