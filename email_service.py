@@ -39,8 +39,15 @@ def _brevo(msg, c):
     t, h = msg.get_body(("plain",)), msg.get_body(("html",))
     if t: p["textContent"] = t.get_content()
     if h: p["htmlContent"] = h.get_content()
-    req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", json.dumps(p).encode(),
-                                 {"api-key": c["BREVO_API_KEY"], "Content-Type": "application/json", "Accept": "application/json"})
+    req = urllib.request.Request(
+        url="https://api.brevo.com/v3/smtp/email",
+        data=json.dumps(p).encode(),
+        headers={"api-key": c["BREVO_API_KEY"],
+                 "Content-Type": "application/json",
+                 "Accept": "application/json",
+                 "User-Agent": "portfolio-mailer/1.0"},
+        method="POST",
+    )
     try:
         urllib.request.urlopen(req, timeout=20).close()
     except urllib.error.HTTPError as e:
@@ -66,7 +73,8 @@ def _deliver(msg, c):
 
 def _base(c, to, subject):
     m = EmailMessage()
-    m["From"] = formataddr((os.getenv("EMAIL_FROM_NAME", "Portfolio"), c["EMAIL_HOST_USER"]))
+    sender = c["EMAIL_HOST_USER"] or os.getenv("BREVO_SENDER_EMAIL", "").strip() or c["MY_RECEIVER_EMAIL"]
+    m["From"] = formataddr((os.getenv("EMAIL_FROM_NAME", "Portfolio"), sender))
     m["To"], m["Subject"] = to, _line(subject)
     return m
 

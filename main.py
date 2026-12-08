@@ -2,6 +2,7 @@ import logging, os, time
 from collections import defaultdict, deque
 from pathlib import Path
 from typing import Optional
+from email_service import EmailError, send_enquiry, send_review
 
 from dotenv import load_dotenv
 load_dotenv()
@@ -77,6 +78,50 @@ class Enquiry(BaseModel):
         if len(v) > {"company": 100, "phone": 30, "technologies": 300, "extra": 2000}[info.field_name]:
             raise ValueError("Too long.")
         return v
+class Review(BaseModel):
+    name: str
+    email: str
+    role: str = ""
+    rating: int
+    review: str
+    website: Optional[str] = ""
+
+    @field_validator("name", "email", "role", "review", mode="before")
+    @classmethod
+    def strip(cls, v):
+        return _clean(v) if isinstance(v, str) else v
+
+    @field_validator("name")
+    @classmethod
+    def name_ok(cls, v):
+        if not v: raise ValueError("This field is required.")
+        if len(v) > 80: raise ValueError("Too long.")
+        return v
+
+    @field_validator("email")
+    @classmethod
+    def email_ok(cls, v):
+        if not EMAIL_RE.match(v) or len(v) > 120: raise ValueError("Enter a valid email address.")
+        return v
+
+    @field_validator("role")
+    @classmethod
+    def role_ok(cls, v):
+        if len(v) > 100: raise ValueError("Too long.")
+        return v
+
+    @field_validator("rating")
+    @classmethod
+    def rating_ok(cls, v):
+        if not 1 <= v <= 5: raise ValueError("Please choose a star rating.")
+        return v
+
+    @field_validator("review")
+    @classmethod
+    def review_ok(cls, v):
+        if len(v) < 10: raise ValueError("Please write at least 10 characters.")
+        if len(v) > 600: raise ValueError("Maximum 600 characters.")
+        return v    
 
 app = FastAPI(title="Freelancer Portfolio", docs_url=None, redoc_url=None)
 origins = [o.strip() for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()]
@@ -155,7 +200,19 @@ STATIC_DIR = BASE_DIR / "static"
 
 if not STATIC_DIR.exists():
     raise RuntimeError(f"Static directory not found: {STATIC_DIR}")
-
+@app.post("/api/review")
+async def review(d: Review, request: Request):
+    ok_msg = "Thank you! Your review has been sent to me for approval."
+    if d.website:
+        return {"ok": True, "message": ok_msg}
+    if limited("review:" + client_ip(request)):
+        return JSONResponse({"ok": False, "message": "Too many requests. Please try again later."}, 429)
+    try:
+        await run_in_threadpool(send_review, d.model_dump(exclude={"website"}))
+    except EmailError:
+        log.exception("Review email failed")
+        return JSONResponse({"ok": False, "message": "Sorry, your review could not be sent right now. Please try again later."}, 502)
+    return {"ok": True, "message": ok_msg}
 app.mount(
     "/",
     StaticFiles(directory=STATIC_DIR, html=True),

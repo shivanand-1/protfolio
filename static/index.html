@@ -9,6 +9,7 @@
 <style>
 :root{--void:#05060f;--mid:#0b1030;--violet:#8a6bff;--cyan:#4fd8ff;--txt:#e7eaff;--mute:#a3a9d4;--glass:rgba(20,24,60,.55);--line:rgba(140,150,255,.22);--serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:radial-gradient(ellipse at 20% 0,#1a1050 0,transparent 50%),radial-gradient(ellipse at 90% 40%,#0d2a55 0,transparent 45%),var(--void);color:var(--txt);font:16px/1.65 var(--sans);overflow-x:hidden}
 a{color:inherit;text-decoration:none}
@@ -31,7 +32,7 @@ section{padding:96px 0}
 #intro p{color:var(--mute);font-size:1.15rem;margin:14px 0 34px}
 #intro canvas{position:absolute;inset:0;z-index:-1}
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(5,6,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav{position:sticky;top:0;z-index:20;background:rgba(5,6,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
 .logo{font-family:var(--serif);font-size:1.3rem;font-weight:700}
 .links{display:flex;gap:22px;align-items:center}
@@ -246,9 +247,10 @@ const CONFIG={
   email:"shivananddevakate497@gmail.com",
   linkedin:"https://www.linkedin.com/in/shivanand-devakate",
   github:"https://github.com/shivanand-1",
-  resume:"C:\Users\shiva\Downloads\files\shivananddevakate.pdrf",            // e.g. "resume.pdf" placed next to index.html
-  photo:"",             // e.g. "profile.jpg" placed next to index.html
-  apiUrl:"/api/enquiry", // Replace with your deployed FastAPI URL
+  resume:"shivanandevakate.pdf",      // put resume.pdf in the same folder as index.html (static/)
+  photo:"jpg9.png",                 // e.g. "profile.jpg" placed next to index.html
+  apiUrl:"/api/enquiry",    // if backend is on another domain, use the full URL
+  reviewUrl:"/api/review",  // same here
   availability:{open:true,text:"Available for freelance projects"}
 };
 const SKILLS={
@@ -307,8 +309,9 @@ const FIELDS=[["name","Your name",1],["company","Company (optional)"],["email","
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const ICON={gh:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.300-1.3-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg>',
- li:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.800v1.600h.1c.5-1 1.800-1.900 3.700-1.900 4 0 4.700 2.600 4.700 6V21h-4v-5c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V21h-4z"/></svg>',
+const ICON={
+ gh:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>',
+ li:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>',
  ml:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'};
 
 /* nav */
@@ -339,7 +342,7 @@ $("#pj").addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b
  dl.showModal()});
 dl.addEventListener("click",e=>{if(e.target===dl)dl.close()});
 
-/* services, testimonials, availability */
+/* services, availability */
 const A=CONFIG.availability;$("#av").className="av"+(A.open?"":" off");$("#av").innerHTML=`<i></i>${esc(A.open?A.text:"Currently unavailable")}`;
 $("#sv").innerHTML=SERVICES.map(v=>`<article class="card"><div class="ic" aria-hidden="true">${v[0]}</div><h3>${v[1]}</h3><p>${v[2]}</p><div class="chips">${v[3].map(t=>`<span class="chip">${t}</span>`).join("")}</div><div class="row"><button class="btn s p" type="button" data-hire="${esc(v[1])}">Hire Me</button></div></article>`).join("");
 
@@ -360,7 +363,8 @@ rf.addEventListener("submit",async e=>{e.preventDefault();const st=$("#rst");st.
  err("review",v("review").length<10?"Please write at least 10 characters.":v("review").length>600?"Maximum 600 characters.":"");
  if(!ok)return;
  const b=$("button[type=submit]",rf);b.disabled=true;b.textContent="Sending…";
- try{const r=await fetch(CONFIG.apiUrl.replace("enquiry","review"),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(rf)))});
+ try{const d=Object.fromEntries(new FormData(rf));d.rating=parseInt(d.rating,10);
+  const r=await fetch(CONFIG.reviewUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
   const j=await r.json().catch(()=>({}));
   if(r.ok){$("#rok p").textContent=j.message||"Your review has been sent.";rf.hidden=true;$("#rok").hidden=false;rf.reset();return}
   if(j.errors)for(const k in j.errors)err(k,j.errors[k]);
